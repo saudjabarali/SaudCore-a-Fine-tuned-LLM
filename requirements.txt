@@ -1,0 +1,14 @@
+torch
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+huggingface_hub
+sentencepiece
+safetensors
+scikit-learn
+pandas
+numpy
+matplotlib
