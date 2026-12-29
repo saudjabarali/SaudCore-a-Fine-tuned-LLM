@@ -1,0 +1,13 @@
+model:
+  name: "Qwen/Qwen2.5-1.5B-Instruct"
+  architecture: "causal_lm"
+  max_length: 2048
+
+training:
+  method: "qlora"
+  quantization:
+    bits: 4
+    type: "nf4"
+    double_quantization: true
+
+  precision: "bf16"
